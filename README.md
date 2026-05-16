@@ -78,7 +78,8 @@ Probe of the role of the population eigengap as the between-community probabilit
 Direct comparison between the empirical error curve and the shape of the Lei–Rinaldo / Davis–Kahan style bound
 
 $$
-K \frac{\|A-\mathbb{E}A\|_{2}^{2}}{n\,\mathrm{gap}^{2}}
+\frac{K \, \|A-\mathbb{E}A\|_{2}^{2}}
+     {n \cdot \mathrm{gap}^{2}}
 $$
 
 This is the main diagnostic figure for understanding which part of the bound drives the transition.
@@ -87,7 +88,8 @@ This is the main diagnostic figure for understanding which part of the bound dri
 Regime map in the logarithmic scaling
 
 $$
-p = \frac{a \log n}{n}, \qquad
+p = \frac{a \log n}{n},
+\qquad
 q = \frac{b \log n}{n}
 $$
 
